@@ -1,0 +1,13 @@
+{
+  "name": "nim-scribus-essential",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Print-first, color-true design tool. Nim/WASM engine + Svelte chrome.",
+  "license": "SEE LICENSE (open-core)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "check": "pnpm --filter web check"
+  }
+}

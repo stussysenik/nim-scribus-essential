@@ -1,0 +1,23 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+web/src/lib/engine.wasm
+web/src/lib/engine.js
+engine/nimcache/
+engine/*.wasm
+engine/*.js
+backend/server
+
+# pocketbase runtime
+pocketbase/pb_data/
+pocketbase/pocketbase
+
+# tooling
+.nimble/
+*.log
+.DS_Store
+.env
+.env.local
